@@ -1,0 +1,21 @@
+id: 10a332f5-b5d8-481b-8fda-518fb8686202
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    fdc69616-142d-43f3-9221-a9c4a18329cd:
+      x: 226.67062314540058
+      y: 14.08704253214639
+name: newOperation
+method: http_post
+description: Post operation
+parameters:
+- type: NewDto
+  description: New Parameter
+  name: value
+  direction: in
+- type: boolean
+  description: New Parameter
+  name: result
+  direction: out
