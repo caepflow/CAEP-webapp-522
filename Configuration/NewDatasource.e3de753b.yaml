@@ -1,0 +1,9 @@
+id: e3de753b-caab-4db5-a817-be8ca3a5b2b5
+type: datasource
+name: NewDatasource
+description: NewDatasource description
+mode: ReadWrite
+rootEntity: NewEntity
+includeAllFields: true
+allowPersistence: false
+fields: []
